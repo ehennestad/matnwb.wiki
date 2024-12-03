@@ -5,7 +5,7 @@
 * [Installation](Installation)
 
 ### Tutorials
-* [Intro to MatNWB](intro)
+* [Intro to MatNWB](Introduction-to-MatNWB)
 * [Basic File Reading](read_demo)
 * [Extracellular Electrophysiology](ecephys)
 * [Calcium Imaging](ophys)
