@@ -1,6 +1,3 @@
-
-<a name="T_7425D6A6"></a>
-# <span style="color:rgb(213,80,0)">Introduction to MatNWB</span>
 <a name="beginToc"></a>
 ## Table of Contents
 [Installing MatNWB](#H_7C0D3928)
